@@ -4,9 +4,8 @@ Answer each question in 3 to 5 sentences. Be specific and honest about what actu
 
 ## 1. What was broken when you started?
 
-- What did the game look like the first time you ran it?
-- List at least two concrete bugs you noticed at the start  
-  (for example: "the hints were backwards").
+- What did the game look like the first time you ran it? It wasn't properly giving me the right clues and we weren't able to know what answer we needed to find. Whenever I would guess a number lower than the actual number, it would say go lower. This doesn't make sense so i had to fix that.
+- List at least two concrete bugs you noticed at the start: The hints were backwards. The logic was also switched. 
 
 **Bug Reproduction Log**
 
@@ -14,7 +13,7 @@ Document at least 3 bugs you found. Add rows as needed.
 
 | Input | Expected Behavior | Actual Behavior | Console Output / Error |
 |-------|-------------------|-----------------|------------------------|
-| | | | |
+| | | | | 
 | | | | |
 | | | | |
 
@@ -22,17 +21,17 @@ Document at least 3 bugs you found. Add rows as needed.
 
 ## 2. How did you use AI as a teammate?
 
-- Which AI tools did you use on this project (for example: ChatGPT, Gemini, Copilot)?
-- Give one example of an AI suggestion that was correct (including what the AI suggested and how you verified the result).
-- Give one example of an AI suggestion that was incorrect or misleading (including what the AI suggested and how you verified the result).
+- Which AI tools did you use on this project (for example: ChatGPT, Gemini, Copilot)? I used Claude
+- Give one example of an AI suggestion that was correct (including what the AI suggested and how you verified the result). The AI suggested that I switch the phrases "go higher" anf "go lower"
+- Give one example of an AI suggestion that was incorrect or misleading (including what the AI suggested and how you verified the result). Most of the AI advice I got was correct so I didn't have any issues.
 
 ---
 
 ## 3. Debugging and testing your fixes
 
-- How did you decide whether a bug was really fixed?
+- How did you decide whether a bug was really fixed? When the game was properly running and everything was working correctly
 - Describe at least one test you ran (manual or using pytest)  
-  and what it showed you about your code.
+  and what it showed you about your code. 
 - Did AI help you design or understand any tests? How?
 
 ---
